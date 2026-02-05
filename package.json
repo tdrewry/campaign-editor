@@ -1,0 +1,71 @@
+ {
+   "name": "@tdrewry/campaign-editor",
+   "version": "0.1.0",
+   "description": "A reusable, game-agnostic campaign/level editor for grid-based games",
+   "type": "module",
+   "main": "./dist/index.cjs",
+   "module": "./dist/index.js",
+   "types": "./dist/index.d.ts",
+   "exports": {
+     ".": {
+       "import": "./dist/index.js",
+       "require": "./dist/index.cjs",
+       "types": "./dist/index.d.ts"
+     },
+     "./adapters": {
+       "import": "./dist/adapters/index.js",
+       "require": "./dist/adapters/index.cjs",
+       "types": "./dist/adapters/index.d.ts"
+     },
+     "./components": {
+       "import": "./dist/components/index.js",
+       "require": "./dist/components/index.cjs",
+       "types": "./dist/components/index.d.ts"
+     }
+   },
+   "files": [
+     "dist",
+     "README.md"
+   ],
+   "scripts": {
+     "build": "tsup",
+     "dev": "tsup --watch",
+     "typecheck": "tsc --noEmit",
+     "prepublishOnly": "npm run build"
+   },
+   "peerDependencies": {
+     "react": "^18.0.0",
+     "react-dom": "^18.0.0",
+     "lucide-react": ">=0.400.0",
+     "tailwindcss": ">=3.0.0",
+     "class-variance-authority": ">=0.7.0",
+     "clsx": ">=2.0.0",
+     "tailwind-merge": ">=2.0.0"
+   },
+   "peerDependenciesMeta": {
+     "lucide-react": { "optional": true }
+   },
+   "devDependencies": {
+     "tsup": "^8.0.0",
+     "typescript": "^5.0.0"
+   },
+   "keywords": [
+     "campaign-editor",
+     "level-editor",
+     "map-editor",
+     "grid-based",
+     "terrain-painter",
+     "react",
+     "typescript",
+     "game-development"
+   ],
+   "license": "MIT",
+   "repository": {
+     "type": "git",
+     "url": "https://github.com/your-username/campaign-editor"
+   },
+   "bugs": {
+     "url": "https://github.com/your-username/campaign-editor/issues"
+   },
+   "homepage": "https://github.com/your-username/campaign-editor#readme"
+ }
